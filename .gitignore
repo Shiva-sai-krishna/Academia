@@ -1,0 +1,31 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+!frontend/.env.*.example
+backend/src/main/resources/application-local.properties
+*.pem
+*.key
+client_secret*.json
+credentials*.json
+*service-account*.json
+
+# Dependencies and build output
+**/node_modules/
+**/target/
+frontend/dist/
+
+# IDE and operating system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
